@@ -1,0 +1,52 @@
+# Virtual environment
+venv/
+.env/
+.venv/
+
+/models
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# IDE configs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+*.tmp
+*.swp
+
+# Jupyter
+.ipynb_checkpoints
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environment & secrets
+*.env
+.envrc
+
+# Model / large data files (if regenerable)
+models/
+*.ckpt
+*.h5
+*.pt
+*.pth
+*.bin
+*.pickle
+*.pkl
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
